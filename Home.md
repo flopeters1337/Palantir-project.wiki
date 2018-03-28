@@ -1,0 +1,2 @@
+# Palantir Project Wiki
+The Palantir Project is an open-source virtual assistant setup to smart-homify your house. This Wiki is the reference material for everything concerning the project. It contains detailed explanations about the project's protocols, configuration and other technical subtleties. It's designed to help you set up your own version of Palantir without pulling your hair out.
